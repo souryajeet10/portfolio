@@ -9,5 +9,8 @@
   "scripts": {
     "build": "tailwindcss -i ./assets/css/tailwind-input.css -o ./assets/css/tailwind.css --minify",
     "preview": "python -m http.server 5173"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
